@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android { namespace 'com.violettune.player'; compileSdk 35
+ defaultConfig { applicationId 'com.violettune.player'; minSdk 23; targetSdk 34; versionCode 5; versionName '0.5' }
+}
